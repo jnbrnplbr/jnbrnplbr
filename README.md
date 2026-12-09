@@ -62,18 +62,6 @@ status:     open to collaborations & freelance work
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,ansible,nginx,mysql,postgres,redis,git,github,githubactions,vscode&theme=dark" alt="DevOps and tools" />
 </p>
 
-<!-- ═══════════════════════════  PROJECTS  ═══════════════════════════ -->
-## 🚀 Featured Projects
-
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| 🔀 [**laravel-workflow-pipelines**](https://github.com/jnbrnplbr/laravel-workflow-pipelines) | Composable workflow pipelines for Laravel apps | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white&style=flat-square) ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white&style=flat-square) |
-| 🤖 [**tcp-ai-ml-workshop**](https://github.com/jnbrnplbr/tcp-ai-ml-workshop) | TESDA Data Science &amp; AI training-cum-production materials | ![AI](https://img.shields.io/badge/-AI%20%2F%20ML-8A2BE2?style=flat-square) ![Data](https://img.shields.io/badge/-Data%20Science-3776AB?style=flat-square) |
-| 💸 [**laravel-gcash-getpaid**](https://github.com/jnbrnplbr/laravel-gcash-getpaid) | GCash GetPaid payment integration for Laravel | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white&style=flat-square) ![GCash](https://img.shields.io/badge/-Payments-007DFE?style=flat-square) |
-| ⚡ [**laravelte-inertiajs-tailwindcss**](https://github.com/jnbrnplbr/laravelte-inertiajs-tailwindcss) | Laravel + Svelte + Inertia.js + Tailwind starter | ![Svelte](https://img.shields.io/badge/-Svelte-FF3E00?logo=svelte&logoColor=white&style=flat-square) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?logo=tailwindcss&logoColor=white&style=flat-square) |
-| 🦀 [**first-rust-app**](https://github.com/jnbrnplbr/first-rust-app) | Learning Rust from the ground up | ![Rust](https://img.shields.io/badge/-Rust-000000?logo=rust&logoColor=white&style=flat-square) |
-| 🏠 [**yadm-environment**](https://github.com/jnbrnplbr/yadm-environment) | My dotfiles &amp; dev environment, managed with yadm | ![Shell](https://img.shields.io/badge/-Shell-4EAA25?logo=gnubash&logoColor=white&style=flat-square) |
-
 <!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
 ## 📊 GitHub Analytics
 

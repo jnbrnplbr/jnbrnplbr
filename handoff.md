@@ -22,11 +22,10 @@
 4. **Quote:** kept from the original README
 5. **`$ whoami`:** YAML-style intro block
 6. **Tech stack:** skillicons.dev, in three rows (Languages / Frameworks / DevOps & Tools)
-7. **Featured projects:** markdown table with stack badges (6 repos)
-8. **GitHub analytics:** profile-summary-cards (details, stats, commit languages, repos per language, productive time at UTC+8), streak card, and a collapsible contribution heatmap
-9. **Latest writing:** auto-filled between `<!-- BLOG-POST-LIST:START -->` and `<!-- BLOG-POST-LIST:END -->`
-10. **Snake animation:** `<picture>` element with dark and light variants
-11. **Footer wave**
+7. **GitHub analytics:** profile-summary-cards (details, stats, commit languages, repos per language, productive time at UTC+8), streak card, and a collapsible contribution heatmap
+8. **Latest writing:** auto-filled between `<!-- BLOG-POST-LIST:START -->` and `<!-- BLOG-POST-LIST:END -->`
+9. **Snake animation:** `<picture>` element with dark and light variants
+10. **Footer wave**
 
 ---
 
@@ -37,7 +36,7 @@ Every image URL was tested on 2026-12-09. These were broken and got replaced:
 | Old service | Status | Replacement |
 | :-- | :-- | :-- |
 | `github-readme-streak-stats.herokuapp.com` | Dead (Heroku free tier ended) | `streak-stats.demolab.com` |
-| `github-readme-stats.vercel.app` (stats + pins) | 503 | `github-profile-summary-cards.vercel.app` + projects table |
+| `github-readme-stats.vercel.app` (stats + pins) | 503 | `github-profile-summary-cards.vercel.app` (pins removed) |
 | `github-profile-trophy.vercel.app` | 504 | Removed |
 | `github-readme-activity-graph.vercel.app` | 402 | `ghchart.rshah.org` heatmap |
 
@@ -59,9 +58,7 @@ These details were guessed from public repo names and the GitHub bio. Confirm or
 
 - [ ] `whoami` → `currently:` items (workflow pipelines, AI/ML workshops, self-hosting)
 - [ ] `whoami` → `role:` "Full-stack developer & tech generalist"
-- [ ] Project description for `laravel-workflow-pipelines` ("Composable workflow pipelines for Laravel apps")
 - [ ] Tech stack icons: drop any you don't actually use (e.g. `ts`, `postgres`, `redis`)
-- [ ] Choice of the 6 featured projects
 - [ ] Badge links: `x.com/jnbrnplbr`, `github.com/jpebora`
 
 ---
@@ -70,7 +67,7 @@ These details were guessed from public repo names and the GitHub bio. Confirm or
 
 - **Change the typing lines:** edit the `lines=` parameter in the typing SVG URL. Separate lines with `;` and URL-encode spaces as `+`.
 - **Change the theme color:** the accent `2C9AB7` is used throughout. Find and replace it to re-theme.
-- **Add a featured project:** add a row to the projects table. Badges come from `https://img.shields.io/badge/-<Label>-<hex>?logo=<simpleicons-slug>&logoColor=white&style=flat-square`.
+- **Bring back a projects section later:** a markdown table with shields.io badges works well (`https://img.shields.io/badge/-<Label>-<hex>?logo=<simpleicons-slug>&logoColor=white&style=flat-square`). Put it between the Tech Stack and Analytics sections.
 - **Add or remove tech icons:** edit the `i=` list in the skillicons.dev URLs (icon IDs: https://skillicons.dev).
 - **Change the number of blog posts:** set `max_post_count` in `.github/workflows/blog-posts.yml`.
 - **Snake colors:** set the `?palette=` / `?color_snake=` options in `.github/workflows/snake.yml` (see [Platane/snk](https://github.com/Platane/snk)).
@@ -92,7 +89,7 @@ docs(profile): redesign README and add auto-update workflows
 
 - Add animated header/footer banners, typing SVG, and social/status badges
 - Add terminal-style "whoami" intro and grouped tech stack icons
-- Replace pinned cards with a featured projects table
+- Remove pinned repo cards (most real projects are private)
 - Swap dead stat services (Heroku streak, readme-stats, trophies,
   activity graph) for working alternatives
 - Add contribution snake workflow (daily, outputs to `output` branch)
