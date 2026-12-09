@@ -93,7 +93,11 @@ status:     open to collaborations & freelance work
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
-- Posts from [Medium](https://jnbrnplbr.medium.com/) will appear here automatically.
+- [Advanced Strategies for Building Vue.js 3 Components: Best Practices and Expert Guidelines](https://jnbrnplbr.medium.com/advanced-strategies-for-building-vue-js-3-components-best-practices-and-expert-guidelines-a51b87181a64?source=rss-76686ce6f61f------2)
+- [Celebrating Solitude: The Empowering Choice to Vibe Alone](https://jnbrnplbr.medium.com/celebrating-solitude-the-empowering-choice-to-vibe-alone-e8d37cb68e20?source=rss-76686ce6f61f------2)
+- [The Paradox of Sharing Goals: How Keeping Quiet Can Lead to Success](https://jnbrnplbr.medium.com/the-paradox-of-sharing-goals-how-keeping-quiet-can-lead-to-success-7e1e58af5d66?source=rss-76686ce6f61f------2)
+- [Rising from the Ashes: A Developer’s Journey Through Burnout and Depression](https://jnbrnplbr.medium.com/rising-from-the-ashes-a-developers-journey-through-burnout-and-depression-7f6b50bb6243?source=rss-76686ce6f61f------2)
+- [The 75 Hard Challenge: Transforming Body and Mind through Discipline and Commitment](https://jnbrnplbr.medium.com/the-75-hard-challenge-transforming-body-and-mind-through-discipline-and-commitment-b7908fdf87a6?source=rss-76686ce6f61f------2)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- ═══════════════════════════  SNAKE  ═══════════════════════════ -->
