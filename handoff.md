@@ -1,31 +1,30 @@
 # Handoff: GitHub Profile README Redesign
 
 **Repo:** `jnbrnplbr/jnbrnplbr` (special profile repo, so `README.md` renders on github.com/jnbrnplbr)
-**Date:** 2026-12-09
-**Status:** Changes are in the working tree. Nothing is committed or pushed yet.
+**Date:** 2026-12-27 (first redesign: 2026-12-09)
+**Status:** The first redesign is live and both workflows run on schedule. The second pass below is in the working tree, not committed yet.
 
 ---
 
-## What changed
+## Second pass (2026-12-27): more informative, less noise
 
-| File | Change |
+| Change | Why |
 | :-- | :-- |
-| `README.md` | Full redesign (details below) |
-| `.github/workflows/snake.yml` | **New.** Generates the contribution snake SVGs daily |
-| `.github/workflows/blog-posts.yml` | **New.** Pulls the latest Medium posts into the README every 6 hours |
-| `handoff.md` | **New.** This file |
+| Added "Currently building" with `laravel-workflow-pipelines` | The page never described any actual work |
+| Tech stack is now a labelled table: main, infra, exploring | 28 unlabelled icons didn't show what is used most |
+| Removed Svelte, Postgres, Redis, Node, Vite, Bash, HTML/CSS, Git, GitHub, Actions, Ubuntu, VS Code icons | Implied by the rest, or no public repo shows them |
+| Added three hand-picked technical posts, and cut the automatic list from 5 to 3 | The newest posts are mostly personal essays |
+| Removed the details, stats, commit-language and productive-time cards, and the heatmap | They repeated each other, showed an email address, and ranked HTML first |
+| Removed the typing SVG, view and follower counters, and the @jpebora badge | They repeated `whoami` or the GitHub sidebar |
 
 ### README sections (top to bottom)
-1. **Header banner:** capsule-render wave with "0xB79e" and a tagline
-2. **Typing SVG:** rotating one-liners about current focus areas
-3. **Badges:** Medium, X, @jpebora, "Open to opportunities", profile views, followers, location
-4. **Quote:** kept from the original README
-5. **`$ whoami`:** YAML-style intro block
-6. **Tech stack:** skillicons.dev, in three rows (Languages / Frameworks / DevOps & Tools)
-7. **GitHub analytics:** profile-summary-cards (details, stats, commit languages, repos per language, productive time at UTC+8), streak card, and a collapsible contribution heatmap
-8. **Latest writing:** auto-filled between `<!-- BLOG-POST-LIST:START -->` and `<!-- BLOG-POST-LIST:END -->`
-9. **Snake animation:** `<picture>` element with dark and light variants
-10. **Footer wave**
+1. **Header banner** and one row of badges (Medium, X, open to work)
+2. **`$ whoami`:** short YAML-style intro
+3. **Currently building:** featured project
+4. **Tech stack:** labelled table with skillicons.dev icons
+5. **Writing:** "Start here" is edited by hand. "Latest posts" is auto-filled between `<!-- BLOG-POST-LIST:START -->` and `<!-- BLOG-POST-LIST:END -->`
+6. **Activity:** streak card, languages by repo, and the contribution snake (dark and light)
+7. **Quote and footer wave**
 
 ---
 
@@ -38,37 +37,27 @@ Every image URL was tested on 2026-12-09. These were broken and got replaced:
 | `github-readme-streak-stats.herokuapp.com` | Dead (Heroku free tier ended) | `streak-stats.demolab.com` |
 | `github-readme-stats.vercel.app` (stats + pins) | 503 | `github-profile-summary-cards.vercel.app` (pins removed) |
 | `github-profile-trophy.vercel.app` | 504 | Removed |
-| `github-readme-activity-graph.vercel.app` | 402 | `ghchart.rshah.org` heatmap |
+| `github-readme-activity-graph.vercel.app` | 402 | `ghchart.rshah.org` heatmap (removed 2026-12-27) |
 
 The old alt text "Gift's LangStat" / "Gift's language" (copied from another template) was removed too.
 
 ---
 
-## Required steps after pushing
-
-1. **Allow workflows to write to the repo.** Settings → Actions → General → Workflow permissions → **Read and write permissions** → Save.
-2. **Build the snake for the first time.** Actions tab → "Generate contribution snake" → **Run workflow**. This creates the `output` branch. Until it runs, the snake image shows as broken (404).
-3. **Load the blog list.** Actions tab → "Latest Medium posts" → **Run workflow**. This fills the Latest Writing section right away instead of waiting up to 6 hours.
-
----
-
 ## Content to verify (written from inference)
 
-These details were guessed from public repo names and the GitHub bio. Confirm or edit them:
+These details were inferred from public repos and the GitHub bio. Confirm or edit them:
 
-- [ ] `whoami` → `currently:` items (workflow pipelines, AI/ML workshops, self-hosting)
-- [ ] `whoami` → `role:` "Full-stack developer & tech generalist"
-- [ ] Tech stack icons: drop any you don't actually use (e.g. `ts`, `postgres`, `redis`)
-- [ ] Badge links: `x.com/jnbrnplbr`, `github.com/jpebora`
+- [ ] `whoami`: role, "automates", and "exploring" lines
+- [ ] Tech stack: Nginx, MySQL, Docker and Ansible are listed, but no original public repo shows them
+- [x] AI & machine learning: confirmed as an accelerated course taken, not taught. The earlier "teaching" and "workshops" lines were wrong and are gone
 
 ---
 
 ## How to maintain it
 
-- **Change the typing lines:** edit the `lines=` parameter in the typing SVG URL. Separate lines with `;` and URL-encode spaces as `+`.
-- **Change the theme color:** the accent `2C9AB7` is used throughout. Find and replace it to re-theme.
-- **Bring back a projects section later:** a markdown table with shields.io badges works well (`https://img.shields.io/badge/-<Label>-<hex>?logo=<simpleicons-slug>&logoColor=white&style=flat-square`). Put it between the Tech Stack and Analytics sections.
-- **Add or remove tech icons:** edit the `i=` list in the skillicons.dev URLs (icon IDs: https://skillicons.dev).
+- **Change the theme color:** the streak card uses `2C9AB7`; the banner and badges use `2c5364`. Find and replace both to re-theme.
+- **Feature another project:** copy the block under "Currently building": linked name, status, two or three sentences, then the stack in backticks.
+- **Add or remove tech icons:** edit the `i=` list in the skillicons.dev URLs and the text label next to it (icon IDs: https://skillicons.dev).
 - **Change the number of blog posts:** set `max_post_count` in `.github/workflows/blog-posts.yml`.
 - **Snake colors:** set the `?palette=` / `?color_snake=` options in `.github/workflows/snake.yml` (see [Platane/snk](https://github.com/Platane/snk)).
 
@@ -85,13 +74,10 @@ These details were guessed from public repo names and the GitHub bio. Confirm or
 ## Suggested commit message
 
 ```
-docs(profile): redesign README and add auto-update workflows
+docs(profile): make README more informative and less crowded
 
-- Add animated header/footer banners, typing SVG, and social/status badges
-- Add terminal-style "whoami" intro and grouped tech stack icons
-- Remove pinned repo cards (most real projects are private)
-- Swap dead stat services (Heroku streak, readme-stats, trophies,
-  activity graph) for working alternatives
-- Add contribution snake workflow (daily, outputs to `output` branch)
-- Add Medium blog post workflow (updates README every 6 hours)
+- Describe laravel-workflow-pipelines as the featured project
+- Replace icon rows with a labelled tech stack table
+- Add hand-picked technical posts and show the 3 latest
+- Drop repeated stat cards, counters, and the typing SVG
 ```

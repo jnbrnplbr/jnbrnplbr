@@ -16,5 +16,5 @@ jobs:
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://medium.com/feed/@jnbrnplbr"
-          max_post_count: 5
+          max_post_count: 3
           commit_message: "docs: update latest blog posts"
